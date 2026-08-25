@@ -62,8 +62,8 @@ Includes network scanning, vulnerability testing, and security learning experime
 
 ## 📫 Contact
 - Telegram: https://t.me/VORNEX_01
-- Instagram: https://www.instagram.com/vornex01
-- Email: mrvornexlinux@gmail.com 
+- Instagram: https://www.instagram.com/vornex_web
+- Email: vornex01v@gmail.com 
 - GitHub: https://github.com/VORNEX-01  
 - LinkedIn: https://www.linkedin.com/in/vornex01
 
