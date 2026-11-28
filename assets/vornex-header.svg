@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
 <title id="title">VΩRNEX | Full-Stack Developer</title>
-<desc id="desc">Graphite and midnight-blue cyber banner with layered light architecture, fine circuit traces, subtle code fragments and an animated VORNEX wordmark.</desc>
+<desc id="desc">Graphite and midnight-blue cyber banner with oversized colorful code receding in perspective from the lower foreground, subtle circuitry and an animated VORNEX wordmark.</desc>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10151d"/><stop offset=".48" stop-color="#202a38"/><stop offset="1" stop-color="#090e17"/></linearGradient>
  <radialGradient id="core" cx="50%" cy="48%" r="58%"><stop stop-color="#17618c" stop-opacity=".42"/><stop offset=".48" stop-color="#172b48" stop-opacity=".2"/><stop offset="1" stop-color="#080d16" stop-opacity="0"/></radialGradient>
- <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67e8f9" stop-opacity="0"/><stop offset=".48" stop-color="#38bdf8" stop-opacity=".18"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient>
  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#f0f3f7"/><stop offset="1" stop-color="#aab3c0"/></linearGradient>
  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00d9ff"/><stop offset=".48" stop-color="#2563eb"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+ <linearGradient id="codeFade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a5b4fc" stop-opacity=".12"/><stop offset=".48" stop-color="#67e8f9" stop-opacity=".30"/><stop offset="1" stop-color="#c084fc" stop-opacity=".48"/></linearGradient>
  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#cbd5e1" stroke-opacity=".045" stroke-width="1"/></pattern>
  <pattern id="micro" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#93c5fd" opacity=".22"/></pattern>
  <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
@@ -27,42 +27,45 @@
  @keyframes black{0%,14%,34%,100%{opacity:0}15%,19%,24%,29%{opacity:.96}20%,23%,30%,33%{opacity:.2}}
  @keyframes shift1{0%,14%,34%,100%{transform:translate(0,0)}15%{transform:translate(-12px,2px)}18%{transform:translate(10px,-3px)}22%{transform:translate(-8px,1px)}27%,31%{transform:translate(5px,0)}33%{transform:translate(0,0)}}
  @keyframes shift2{0%,14%,34%,100%{transform:translate(0,0)}16%{transform:translate(11px,-2px)}19%{transform:translate(-10px,2px)}24%{transform:translate(8px,0)}28%,32%{transform:translate(-4px,-1px)}33%{transform:translate(0,0)}}
- @media(max-width:700px){.logo{letter-spacing:8px}.ambient{opacity:.55}.code{font-size:17px!important}.sub{font-size:20px!important;letter-spacing:3px!important}.tiny{display:none}}
+ @media(max-width:700px){.logo{letter-spacing:8px}.ambient{opacity:.55}.codeplane{opacity:.23}.sub{font-size:20px!important;letter-spacing:3px!important}.tiny{display:none}}
  @media(prefers-reduced-motion:reduce){.white,.blue,.violet,.black,.shift1,.shift2{animation:none}.white{opacity:1}.blue,.violet,.black{opacity:0}}
 </style>
 <g clip-path="url(#frame)">
  <rect width="1600" height="520" fill="url(#bg)"/><rect width="1600" height="520" fill="url(#core)"/><rect width="1600" height="520" fill="url(#grid)"/>
- <!-- soft atmospheric light -->
  <ellipse cx="800" cy="255" rx="520" ry="190" fill="#087cff" opacity=".09" filter="url(#blur)"/>
  <ellipse cx="180" cy="250" rx="250" ry="300" fill="#0ea5e9" opacity=".08" filter="url(#blur)"/>
  <ellipse cx="1430" cy="270" rx="270" ry="300" fill="#7c3aed" opacity=".07" filter="url(#blur)"/>
- <!-- layered angular light architecture, not panels -->
+ <!-- oversized code typography on receding perspective planes, no panels -->
+ <g class="codeplane" opacity=".43">
+  <g transform="matrix(1,-0.22,0.12,0.72,-42,118)">
+   <text x="0" y="35" font-size="21" fill="#a5b4fc">const interface = await createApp({</text>
+   <text x="8" y="100" font-size="27" fill="#67e8f9">  architecture: "scalable",</text>
+   <text x="15" y="174" font-size="34" fill="#c4b5fd">  security: true,</text>
+   <text x="22" y="260" font-size="43" fill="#86efac">  deploy: "production"</text>
+   <text x="30" y="355" font-size="52" fill="#f0abfc">}); // VORNEX</text>
+  </g>
+  <g transform="matrix(-1,-0.22,-0.12,0.72,1642,118)" text-anchor="end">
+   <text x="0" y="35" font-size="21" fill="#67e8f9">class Vornex(FullStackDeveloper):</text>
+   <text x="-8" y="100" font-size="27" fill="#c4b5fd">  def build(self):</text>
+   <text x="-15" y="174" font-size="34" fill="#fbbf24">    return clean_code</text>
+   <text x="-22" y="260" font-size="43" fill="#86efac">  secure( ); ship( )</text>
+   <text x="-30" y="355" font-size="52" fill="#93c5fd"># 0x7F3A / 010101</text>
+  </g>
+ </g>
+ <!-- fine circuit traces at the outer edges -->
  <g class="ambient" fill="none" stroke-linejoin="round">
-  <path d="M-90 420L250 70 470 70 180 520" stroke="#60a5fa" stroke-opacity=".16" stroke-width="2"/>
-  <path d="M-30 460L290 125 410 125 140 520" stroke="#67e8f9" stroke-opacity=".10" stroke-width="12"/>
-  <path d="M1690 80L1350 450 1130 450 1420 0" stroke="#a78bfa" stroke-opacity=".15" stroke-width="2"/>
-  <path d="M1630 45L1310 390 1190 390 1460 0" stroke="#60a5fa" stroke-opacity=".09" stroke-width="12"/>
+  <path d="M-90 420L250 70 470 70 180 520M-30 460L290 125 410 125 140 520" stroke="#60a5fa" stroke-opacity=".13" stroke-width="2"/>
+  <path d="M1690 80L1350 450 1130 450 1420 0M1630 45L1310 390 1190 390 1460 0" stroke="#a78bfa" stroke-opacity=".13" stroke-width="2"/>
   <path d="M0 115L260 0M1600 410L1330 520" stroke="#94a3b8" stroke-opacity=".12"/>
   <path d="M0 470L250 470 300 420M1600 55L1360 55 1310 105" stroke="url(#blue)" stroke-opacity=".5" stroke-width="2"/>
  </g>
- <!-- fine circuit traces framing the central space -->
- <g fill="none" stroke="#67e8f9" stroke-opacity=".28" stroke-width="1.5">
+ <g fill="none" stroke="#67e8f9" stroke-opacity=".22" stroke-width="1.5">
   <path d="M0 170H110L150 130H300M0 188H82L128 142H220M0 205H65L105 165H180"/>
   <path d="M1600 330H1490L1450 370H1300M1600 312H1518L1472 358H1380M1600 295H1535L1495 335H1420"/>
-  <path d="M260 0V42L300 82V112M290 0V28L330 68M1340 520V478L1300 438V408M1310 520V492L1270 452"/>
  </g>
- <g fill="#67e8f9" opacity=".65"><circle cx="300" cy="112" r="3"/><circle cx="220" cy="142" r="2.5"/><circle cx="1300" cy="408" r="3"/><circle cx="1380" cy="358" r="2.5"/></g>
- <!-- restrained code fragments, integrated into the environment -->
- <g class="code tiny" font-size="17" opacity=".55">
-  <text x="74" y="280" fill="#67e8f9">01 // initialize</text>
-  <text x="74" y="306" fill="#a5b4fc">const vision = true;</text>
-  <text x="74" y="332" fill="#86efac">build( ); deploy( );</text>
-  <text x="1270" y="185" fill="#c4b5fd">0101 / 0x7F3A</text>
-  <text x="1270" y="211" fill="#67e8f9">auth.secure = true</text>
-  <text x="1270" y="237" fill="#fbbf24">response.status(200)</text>
- </g>
+ <g fill="#67e8f9" opacity=".55"><circle cx="300" cy="112" r="3"/><circle cx="220" cy="142" r="2.5"/><circle cx="1300" cy="408" r="3"/><circle cx="1380" cy="358" r="2.5"/></g>
  <g opacity=".18" fill="url(#micro)"><path d="M20 20H350V110H20z"/><path d="M1250 410H1580V500H1250z"/></g>
- <!-- centerline and wordmark -->
+ <!-- wordmark remains unobstructed and dominant -->
  <path d="M520 322H1080" stroke="#dbeafe" stroke-opacity=".18"/>
  <path d="M650 322H950" stroke="url(#blue)" stroke-width="3" filter="url(#neon)"/>
  <g class="logo" font-size="156" text-anchor="middle">
