@@ -1,15 +1,11 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/VORNEX-01/VORNEX-01/main/assets/vornex-header.svg" width="100%" alt="VORNEX custom neon 3D developer banner"/>
-
-<br/>
+<img src="https://raw.githubusercontent.com/VORNEX-01/VORNEX-01/main/assets/vornex-header.svg" width="100%" alt="VORNEX cyber developer banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=760&lines=FULL-STACK+DEVELOPER;REACT+%2B+TYPESCRIPT+%2B+DJANGO;BUILDING+REAL+WEB+APPLICATIONS;LEARNING+SECURITY.+THINKING+IN+SYSTEMS." alt="Animated VORNEX introduction"/>
 
-<br/><br/>
-
-<a href="https://github.com/VORNEX-01"><img src="https://img.shields.io/badge/GITHUB-VORNEX--01-0B1020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
-<a href="https://www.linkedin.com/in/vornex01"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0B1020?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn profile"/></a>
+<a href="https://github.com/VORNEX-01"><img src="https://img.shields.io/badge/GITHUB-VORNEX--01-080808?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
+<a href="https://www.linkedin.com/in/vornex01"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-080808?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn profile"/></a>
 
 </div>
 
@@ -25,8 +21,6 @@ I turn ideas into functional web products, combining thoughtful frontend experie
 
 </div>
 
-<br/>
-
 ```bash
 ┌──(vornex㉿dev)-[~]
 └─$ cat profile.txt
@@ -34,11 +28,13 @@ I turn ideas into functional web products, combining thoughtful frontend experie
   ROLE       Full-Stack Developer
   FRONTEND   React · TypeScript · JavaScript · Tailwind CSS
   BACKEND    Python · Django · Django REST Framework
-  LEARNING   Web Security · Linux · Networking
+  ALSO       PHP · WordPress · Rust
+  TOOLS      Git · Postman · Cursor · Linux · Kali Linux
+  LEARNING   Web Security · Networking · Better architecture
   MINDSET    Understand it. Build it. Test it. Improve it.
 ```
 
-> AI is part of my toolkit, not a substitute for understanding. I focus on the architecture, review the output, test the behavior, and keep learning how the systems work.
+> AI is part of my toolkit, not a substitute for understanding. I focus on architecture, review the output, test behavior, and keep learning how systems work.
 
 ## `01 / TECH ARSENAL`
 
@@ -46,24 +42,37 @@ I turn ideas into functional web products, combining thoughtful frontend experie
 
 **FRONTEND**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&theme=dark" alt="Frontend technologies"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS and Vite"/>
 
-**BACKEND & DATA**
+**BACKEND & LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=python,django,postgres,sqlite&theme=dark" alt="Backend technologies"/>
+<img src="https://skillicons.dev/icons?i=python,django,php,rust&theme=dark" alt="Python, Django, PHP and Rust"/>
+
+**DATABASES & API WORK**
+
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,postman&theme=dark" alt="PostgreSQL, SQLite, Redis and Postman"/>
 
 **TOOLS & SYSTEMS**
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" alt="Tools and systems"/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,wordpress&theme=dark" alt="Git, GitHub, Linux, VS Code and WordPress"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/CURSOR-IDE-171717?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor IDE"/>
+<img src="https://img.shields.io/badge/REST-APIs-171717?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/KALI-LINUX-171717?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
+<img src="https://img.shields.io/badge/BRAVE-BROWSER-171717?style=for-the-badge&logo=brave&logoColor=white" alt="Brave Browser"/>
 
 </div>
+
+<sub>PHP and WordPress: basic familiarity. Rust: learning. Web security and Kali Linux: learning in legal lab environments.</sub>
 
 ## `02 / FEATURED BUILD`
 
 <div align="center">
 
 <a href="https://github.com/VORNEX-01/asterloom-27">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=VORNEX-01&repo=asterloom-27&hide_border=true&bg_color=080F20&title_color=60A5FA&icon_color=38BDF8&text_color=C9D1D9" alt="ASTERLOOM 27 repository card"/>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=VORNEX-01&repo=asterloom-27&hide_border=true&bg_color=080808&title_color=FFFFFF&icon_color=38BDF8&text_color=C9D1D9" alt="ASTERLOOM 27 repository card"/>
 </a>
 
 ### ASTERLOOM 27
@@ -71,7 +80,7 @@ I turn ideas into functional web products, combining thoughtful frontend experie
 
 A SaaS-style application for managing projects, tasks, clients, and reports. Built with a React + TypeScript frontend and a Django REST backend.
 
-<a href="https://github.com/VORNEX-01/asterloom-27"><img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-0B1020?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View ASTERLOOM 27 source repository"/></a>
+<a href="https://github.com/VORNEX-01/asterloom-27"><img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-080808?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View ASTERLOOM 27 source repository"/></a>
 
 </div>
 
@@ -80,24 +89,24 @@ A SaaS-style application for managing projects, tasks, clients, and reports. Bui
 ## `03 / CURRENTLY EXPLORING`
 
 - Application security fundamentals and common web vulnerabilities.
-- Linux command-line workflows and system fundamentals.
+- Linux command-line workflows and Kali Linux lab tools.
 - Networking concepts behind modern web applications.
-- Better architecture, testing, and maintainable full-stack code.
+- Rust fundamentals, better architecture, testing, and maintainable code.
 
 ## `04 / GITHUB SIGNAL`
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=VORNEX-01&show_icons=true&hide_border=true&bg_color=080F20&title_color=60A5FA&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VORNEX-01&layout=compact&hide_border=true&bg_color=080F20&title_color=60A5FA&text_color=C9D1D9" alt="Most used languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=VORNEX-01&show_icons=true&hide_border=true&bg_color=080808&title_color=FFFFFF&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VORNEX-01&layout=compact&hide_border=true&bg_color=080808&title_color=FFFFFF&text_color=C9D1D9" alt="Most used languages"/>
 
 <br/>
 
-<img width="78%" src="https://streak-stats.demolab.com?user=VORNEX-01&theme=tokyonight&hide_border=true&background=080F20&ring=2563EB&fire=38BDF8&currStreakLabel=60A5FA" alt="GitHub contribution streak"/>
+<img width="78%" src="https://streak-stats.demolab.com?user=VORNEX-01&theme=dark&hide_border=true&background=080808&ring=2563EB&fire=38BDF8&currStreakLabel=FFFFFF" alt="GitHub contribution streak"/>
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VORNEX-01&bg_color=080F20&color=93C5FD&line=2563EB&point=38BDF8&area=true&hide_border=true" alt="GitHub activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VORNEX-01&bg_color=080808&color=C9D1D9&line=2563EB&point=38BDF8&area=true&hide_border=true" alt="GitHub activity graph"/>
 
 </div>
 
@@ -113,7 +122,7 @@ A SaaS-style application for managing projects, tasks, clients, and reports. Bui
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:0B1F46,100:0757C8&height=3&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:333333,100:050505&height=3&section=footer" width="100%" alt=""/>
 
 ### BUILD. LEARN. SHIP. REPEAT.
 
