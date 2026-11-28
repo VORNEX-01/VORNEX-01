@@ -1,59 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-labelledby="t d">
-<title id="t">VORNEX | Full-stack developer</title>
-<desc id="d">Responsive monochrome cyber banner with colorful code fragments and a white VORNEX wordmark with a periodic blue glitch effect.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
+<title id="title">VΩRNEX cyber identity</title>
+<desc id="desc">Black and white responsive developer banner with colorful dimensional code and a periodic blue violet glitching VORNEX wordmark.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#030405"/><stop offset=".55" stop-color="#0b0d10"/><stop offset="1" stop-color="#020304"/></linearGradient>
- <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#e7e9ed"/><stop offset="1" stop-color="#9299a3"/></linearGradient>
- <linearGradient id="electric" x1="0" x2="1"><stop stop-color="#00d9ff"/><stop offset=".5" stop-color="#2563eb"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
- <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
- <pattern id="scan" width="3" height="5" patternUnits="userSpaceOnUse"><path d="M0 4H3" stroke="#fff" stroke-opacity=".025"/></pattern>
- <filter id="glow" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="blueGlow" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020304"/><stop offset=".55" stop-color="#0b0c10"/><stop offset="1" stop-color="#010203"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#e7e9ed"/><stop offset="1" stop-color="#8d949e"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00d9ff"/><stop offset=".5" stop-color="#2563eb"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+ <filter id="glow" x="-40%" y="-50%" width="180%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.5"/></filter>
 </defs>
 <style>
- text{ text-rendering:geometricPrecision }
- .word{font-family:Impact,'Arial Narrow','Roboto Condensed',sans-serif;font-weight:900;letter-spacing:24px}
- .main{fill:url(#metal);animation:normal 6s steps(1,end) infinite}
- .blue{fill:#087cff;opacity:0;animation:blue 6s steps(1,end) infinite}
- .dark{fill:#020408;opacity:0;animation:dark 6s steps(1,end) infinite}
- .cyan{fill:#37d9ff;opacity:0;animation:cyan 6s steps(1,end) infinite}
- .a{animation:shiftA 6s steps(1,end) infinite}
- .b{animation:shiftB 6s steps(1,end) infinite}
- @keyframes normal{0%,34%,66%,100%{opacity:1}35%,65%{opacity:.08}}
- @keyframes blue{0%,34%,66%,100%{opacity:0}35%,39%,46%,59%{opacity:.92}40%,45%,60%,65%{opacity:.22}}
- @keyframes dark{0%,34%,66%,100%{opacity:0}36%,42%,49%,58%{opacity:.9}43%,48%,59%,65%{opacity:.18}}
- @keyframes cyan{0%,34%,66%,100%{opacity:0}37%,44%,51%,57%{opacity:.95}45%,50%,58%,65%{opacity:.12}}
- @keyframes shiftA{0%,34%,66%,100%{transform:translate(0,0)}35%{transform:translate(-9px,2px)}38%{transform:translate(7px,-2px)}42%{transform:translate(-5px,1px)}48%,58%{transform:translate(4px,0)}65%{transform:translate(0,0)}}
- @keyframes shiftB{0%,34%,66%,100%{transform:translate(0,0)}36%{transform:translate(8px,-2px)}40%{transform:translate(-7px,1px)}45%{transform:translate(6px,0)}51%,60%{transform:translate(-3px,-1px)}65%{transform:translate(0,0)}}
- @media(max-width:700px){
-  .word{letter-spacing:12px}
-  .sidecode{opacity:.25}
-  .micro{display:none}
- }
- @media(prefers-reduced-motion:reduce){
-  .main,.blue,.dark,.cyan,.a,.b{animation:none}
-  .main{opacity:1}.blue,.dark,.cyan{opacity:0}
- }
+ .logo{font-family:Impact,'Arial Narrow','Roboto Condensed',sans-serif;font-weight:900;letter-spacing:27px}
+ .white{fill:url(#silver);animation:white 4.8s steps(1,end) infinite}
+ .blue{fill:#087cff;opacity:0;animation:blue 4.8s steps(1,end) infinite}
+ .violet{fill:#a855f7;opacity:0;animation:violet 4.8s steps(1,end) infinite}
+ .black{fill:#02040a;opacity:0;animation:black 4.8s steps(1,end) infinite}
+ .shift1{animation:shift1 4.8s steps(1,end) infinite}
+ .shift2{animation:shift2 4.8s steps(1,end) infinite}
+ @keyframes white{0%,40%,56%,100%{opacity:1}41%,55%{opacity:.04}}
+ @keyframes blue{0%,40%,56%,100%{opacity:0}41%,43%,47%,52%{opacity:1}44%,46%,53%,55%{opacity:.18}}
+ @keyframes violet{0%,40%,56%,100%{opacity:0}42%,45%,49%,53%{opacity:.95}46%,48%,54%,55%{opacity:.12}}
+ @keyframes black{0%,40%,56%,100%{opacity:0}41%,44%,48%,52%{opacity:.95}45%,47%,53%,55%{opacity:.15}}
+ @keyframes shift1{0%,40%,56%,100%{transform:translate(0,0)}41%{transform:translate(-10px,2px)}43%{transform:translate(8px,-3px)}46%{transform:translate(-6px,1px)}50%,53%{transform:translate(4px,0)}55%{transform:translate(0,0)}}
+ @keyframes shift2{0%,40%,56%,100%{transform:translate(0,0)}42%{transform:translate(9px,-2px)}45%{transform:translate(-8px,2px)}48%{transform:translate(7px,0)}51%,54%{transform:translate(-3px,-1px)}55%{transform:translate(0,0)}}
+ @media(max-width:700px){.logo{letter-spacing:11px}.code{opacity:.28}.sub{font-size:20px!important;letter-spacing:3px!important}.smallcode{display:none}}
+ @media(prefers-reduced-motion:reduce){.white,.blue,.violet,.black,.shift1,.shift2{animation:none}.white{opacity:1}.blue,.violet,.black{opacity:0}}
 </style>
-<rect width="1600" height="480" fill="url(#bg)"/><rect width="1600" height="480" fill="url(#grid)"/><rect width="1600" height="480" fill="url(#scan)"/>
-<g fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="1.5"><path d="M0 70H230l35 35h110M1600 70h-230l-35 35h-110M0 410h220l38-38h120M1600 410h-220l-38-38h-120"/><path d="M70 0v480M1530 0v480"/></g>
-<g fill="none" stroke="url(#electric)" stroke-width="2" opacity=".8"><path d="M0 145h155l28 28h95M1600 145h-155l-28 28h-95M0 340h165l28-28h85M1600 340h-165l-28-28h-85"/></g>
-<g class="sidecode" font-family="monospace" font-weight="700">
- <text x="64" y="126" font-size="24" fill="#35d8ff">const</text><text x="64" y="158" font-size="21" fill="#f3f4f6">build = async () =&gt; {</text><text x="92" y="190" font-size="21" fill="#a78bfa">return</text><text x="174" y="190" font-size="21" fill="#facc15"> secure();</text><text x="64" y="222" font-size="21" fill="#f3f4f6">}</text>
- <text x="1240" y="126" font-size="23" fill="#a78bfa">class</text><text x="1320" y="126" font-size="23" fill="#35d8ff"> VORNEX</text><text x="1265" y="158" font-size="20" fill="#f3f4f6">deploy()</text><text x="1265" y="190" font-size="20" fill="#fb7185">return</text><text x="1350" y="190" font-size="20" fill="#34d399"> true;</text>
+<rect width="1600" height="500" fill="url(#bg)"/><rect width="1600" height="500" fill="url(#grid)"/>
+<!-- Dimensional code fragments -->
+<g class="code" font-family="monospace" font-weight="700">
+ <g opacity=".22" transform="translate(5 6)" filter="url(#shadow)"><text x="74" y="115" font-size="31" fill="#35d8ff">const</text><text x="74" y="155" font-size="25" fill="#f3f4f6">build = async () =&gt; {</text><text x="105" y="195" font-size="24" fill="#a78bfa">return secure();</text><text x="74" y="235" font-size="25" fill="#facc15">}</text></g>
+ <text x="74" y="115" font-size="31" fill="#35d8ff">const</text><text x="74" y="155" font-size="25" fill="#f3f4f6">build = async () =&gt; {</text><text x="105" y="195" font-size="24" fill="#a78bfa">return</text><text x="194" y="195" font-size="24" fill="#facc15"> secure();</text><text x="74" y="235" font-size="25" fill="#f3f4f6">}</text>
+ <g opacity=".2" transform="translate(5 6)"><text x="1195" y="115" font-size="28" fill="#a78bfa">class</text><text x="1280" y="115" font-size="28" fill="#35d8ff"> VORNEX</text><text x="1220" y="155" font-size="24" fill="#f3f4f6">deploy()</text><text x="1220" y="195" font-size="23" fill="#fb7185">return true;</text></g>
+ <text x="1195" y="115" font-size="28" fill="#a78bfa">class</text><text x="1280" y="115" font-size="28" fill="#35d8ff"> VORNEX</text><text x="1220" y="155" font-size="24" fill="#f3f4f6">deploy()</text><text x="1220" y="195" font-size="23" fill="#fb7185">return</text><text x="1310" y="195" font-size="23" fill="#34d399"> true;</text>
+ <text class="smallcode" x="85" y="430" font-size="18" fill="#64748b">01001000 01000001 01000011 01001011</text><text class="smallcode" x="1190" y="430" font-size="18" fill="#38bdf8">sudo ./build_future</text>
+ <text class="smallcode" x="500" y="75" font-size="17" fill="#64748b">async / await / deploy / secure</text><text class="smallcode" x="1010" y="75" font-size="17" fill="#a78bfa">0xV0RNEX</text>
 </g>
-<g class="micro" font-family="monospace" font-size="15" fill="#8b929d" opacity=".7"><text x="90" y="448">01001000 01000001 01000011 01001011</text><text x="1180" y="448" fill="#38bdf8">sudo ./build_future</text><text x="650" y="56" letter-spacing="4">SYSTEM // ONLINE</text><text x="990" y="56" letter-spacing="4">VNX_027</text></g>
-<ellipse cx="800" cy="228" rx="390" ry="130" fill="#fff" opacity=".035" filter="url(#glow)"/>
-<g class="word" font-size="156" text-anchor="middle">
- <text class="dark b" x="800" y="258">VORNEX</text>
- <text class="blue a" x="800" y="258">VORNEX</text>
- <text class="cyan b" x="800" y="258">VORNEX</text>
- <text class="main" x="800" y="258">VORNEX</text>
+<ellipse cx="800" cy="245" rx="440" ry="155" fill="#fff" opacity=".035" filter="url(#glow)"/>
+<!-- Extruded metallic wordmark -->
+<g class="logo" font-size="158" text-anchor="middle">
+ <text x="800" y="278" fill="#090b10" opacity=".95" transform="translate(0 13)">VΩRNEX</text>
+ <text x="800" y="278" fill="#4b5563" opacity=".8" transform="translate(0 7)">VΩRNEX</text>
+ <text class="black shift2" x="800" y="278">VΩRNEX</text>
+ <text class="violet shift1" x="800" y="278">VΩRNEX</text>
+ <text class="blue shift2" x="800" y="278">VΩRNEX</text>
+ <text class="white" x="800" y="278">VΩRNEX</text>
 </g>
-<path d="M420 300H1180" stroke="#fff" stroke-opacity=".55"/><path d="M585 300H1015" stroke="url(#electric)" stroke-width="3" filter="url(#blueGlow)"/>
-<text x="800" y="350" fill="#e5e7eb" font-family="monospace" font-size="22" letter-spacing="7" text-anchor="middle">ENGINEERING DIGITAL EXPERIENCES</text>
-<text class="micro" x="800" y="384" fill="#737b87" font-family="monospace" font-size="14" letter-spacing="5" text-anchor="middle">CODE / BUILD / SECURE / EVOLVE</text>
-<g fill="#fff"><circle cx="70" cy="240" r="3"/><circle cx="1530" cy="240" r="3"/></g>
-<path d="M20 20h42M20 20v42M1580 20h-42M1580 20v42M20 460h42M20 460v-42M1580 460h-42M1580 460v-42" fill="none" stroke="#fff" stroke-opacity=".5"/>
-<rect x="1" y="1" width="1598" height="478" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
+<path d="M420 315H1180" stroke="#fff" stroke-opacity=".24"/><path d="M585 315H1015" stroke="url(#blue)" stroke-width="3" filter="url(#glow)"/>
+<text class="sub" x="800" y="370" fill="#f3f4f6" font-family="monospace" font-size="25" font-weight="700" letter-spacing="8" text-anchor="middle">FULL-STACK DEVELOPER</text>
+<text class="smallcode" x="800" y="408" fill="#9ca3af" font-family="monospace" font-size="17" letter-spacing="4" text-anchor="middle">REACT  /  TYPESCRIPT  /  PYTHON  /  DJANGO</text>
 </svg>
