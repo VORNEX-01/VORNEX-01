@@ -2,13 +2,13 @@
 <title id="title">VΩRNEX | Full-Stack Developer</title>
 <desc id="desc">Graphite and midnight-blue cyber banner with oversized colorful code receding in perspective from the lower foreground, subtle circuitry and an animated VORNEX wordmark.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10151d"/><stop offset=".48" stop-color="#202a38"/><stop offset="1" stop-color="#090e17"/></linearGradient>
- <radialGradient id="core" cx="50%" cy="48%" r="58%"><stop stop-color="#17618c" stop-opacity=".42"/><stop offset=".48" stop-color="#172b48" stop-opacity=".2"/><stop offset="1" stop-color="#080d16" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d16"/><stop offset=".48" stop-color="#111c2b"/><stop offset="1" stop-color="#050912"/></linearGradient>
+ <radialGradient id="core" cx="50%" cy="48%" r="58%"><stop stop-color="#073b59" stop-opacity=".34"/><stop offset=".48" stop-color="#10243c" stop-opacity=".18"/><stop offset="1" stop-color="#080d16" stop-opacity="0"/></radialGradient>
  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#f0f3f7"/><stop offset="1" stop-color="#aab3c0"/></linearGradient>
  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00d9ff"/><stop offset=".48" stop-color="#2563eb"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
  <linearGradient id="codeFade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a5b4fc" stop-opacity=".12"/><stop offset=".48" stop-color="#67e8f9" stop-opacity=".30"/><stop offset="1" stop-color="#c084fc" stop-opacity=".48"/></linearGradient>
- <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#cbd5e1" stroke-opacity=".045" stroke-width="1"/></pattern>
- <pattern id="micro" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#93c5fd" opacity=".22"/></pattern>
+ 
+ 
  <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
  <filter id="neon" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <clipPath id="frame"><rect width="1600" height="520"/></clipPath>
@@ -31,46 +31,55 @@
  @media(prefers-reduced-motion:reduce){.white,.blue,.violet,.black,.shift1,.shift2{animation:none}.white{opacity:1}.blue,.violet,.black{opacity:0}}
 </style>
 <g clip-path="url(#frame)">
- <rect width="1600" height="520" fill="url(#bg)"/><rect width="1600" height="520" fill="url(#core)"/><rect width="1600" height="520" fill="url(#grid)"/>
- <ellipse cx="800" cy="255" rx="520" ry="190" fill="#087cff" opacity=".09" filter="url(#blur)"/>
- <ellipse cx="180" cy="250" rx="250" ry="300" fill="#0ea5e9" opacity=".08" filter="url(#blur)"/>
- <ellipse cx="1430" cy="270" rx="270" ry="300" fill="#7c3aed" opacity=".07" filter="url(#blur)"/>
- <!-- oversized syntax-highlighted code fields receding into depth, no panels -->
- <g class="codeplane" opacity=".48">
+ <rect width="1600" height="520" fill="url(#bg)"/><rect width="1600" height="520" fill="url(#core)"/>
+ <ellipse cx="800" cy="255" rx="570" ry="230" fill="#07517a" opacity=".10" filter="url(#blur)"/>
+ <ellipse cx="180" cy="250" rx="250" ry="300" fill="#075477" opacity=".07" filter="url(#blur)"/>
+ <ellipse cx="1430" cy="270" rx="270" ry="300" fill="#263a72" opacity=".07" filter="url(#blur)"/>
+ <!-- oversized perspective code fields with authentic editor-style syntax colors -->
+ <g class="codeplane" opacity=".54">
   <g transform="matrix(1.08,-0.24,0.16,0.82,-38,86)">
    <g class="code">
-    <text x="0" y="34" font-size="29"><tspan fill="#c084fc">const</tspan><tspan fill="#e2e8f0"> app </tspan><tspan fill="#7dd3fc">=</tspan><tspan fill="#e2e8f0"> await </tspan><tspan fill="#60a5fa">createApp</tspan><tspan fill="#e2e8f0">({</tspan></text>
-    <text x="8" y="94" font-size="36"><tspan fill="#e2e8f0">  </tspan><tspan fill="#93c5fd">name</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#a7f3d0">"VORNEX"</tspan><tspan fill="#e2e8f0">,</tspan></text>
-    <text x="16" y="160" font-size="43"><tspan fill="#e2e8f0">  </tspan><tspan fill="#c084fc">async</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#60a5fa">function</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#fbbf24">deploy</tspan><tspan fill="#e2e8f0">() {</tspan></text>
-    <text x="24" y="232" font-size="50"><tspan fill="#e2e8f0">    </tspan><tspan fill="#c084fc">return</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#60a5fa">secureBuild</tspan><tspan fill="#e2e8f0">();</tspan></text>
-    <text x="32" y="310" font-size="57"><tspan fill="#e2e8f0">  }</tspan><tspan fill="#64748b">  // shipped</tspan></text>
-    <text x="40" y="390" font-size="63"><tspan fill="#c084fc">export</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#c084fc">default</tspan><tspan fill="#e2e8f0"> app;</tspan></text>
+    <text x="0" y="24" font-size="31"><tspan fill="#c084fc">const</tspan><tspan fill="#e2e8f0"> app </tspan><tspan fill="#7dd3fc">=</tspan><tspan fill="#e2e8f0"> await </tspan><tspan fill="#60a5fa">createApp</tspan><tspan fill="#e2e8f0">({</tspan></text>
+    <text x="8" y="82" font-size="38"><tspan fill="#e2e8f0">  </tspan><tspan fill="#93c5fd">nickname</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#a7f3d0">"VΩRNEX"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+    <text x="16" y="148" font-size="44"><tspan fill="#e2e8f0">  </tspan><tspan fill="#c084fc">async</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#60a5fa">function</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#fbbf24">deploy</tspan><tspan fill="#e2e8f0">() {</tspan></text>
+    <text x="24" y="220" font-size="51"><tspan fill="#e2e8f0">    </tspan><tspan fill="#c084fc">return</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#60a5fa">secureBuild</tspan><tspan fill="#e2e8f0">();</tspan></text>
+    <text x="32" y="298" font-size="58"><tspan fill="#e2e8f0">  }</tspan><tspan fill="#64748b">  // shipped</tspan></text>
+    <text x="40" y="378" font-size="64"><tspan fill="#c084fc">export</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#c084fc">default</tspan><tspan fill="#e2e8f0"> app;</tspan></text>
    </g>
   </g>
-  <g transform="matrix(-1.08,-0.24,-0.16,0.82,1638,86)" text-anchor="end">
+  <g transform="matrix(1.04,-0.24,-0.15,0.82,1110,86)">
    <g class="code">
-    <text x="0" y="34" font-size="29"><tspan fill="#c084fc">class</tspan><tspan fill="#e2e8f0"> Vornex(</tspan><tspan fill="#60a5fa">FullStack</tspan><tspan fill="#e2e8f0">):</tspan></text>
-    <text x="-8" y="94" font-size="36"><tspan fill="#e2e8f0">  </tspan><tspan fill="#c084fc">def</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#fbbf24">build</tspan><tspan fill="#e2e8f0">(self):</tspan></text>
-    <text x="-16" y="160" font-size="43"><tspan fill="#e2e8f0">    </tspan><tspan fill="#c084fc">return</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#a7f3d0">"clean_code"</tspan></text>
-    <text x="-24" y="232" font-size="50"><tspan fill="#e2e8f0">  </tspan><tspan fill="#60a5fa">secure</tspan><tspan fill="#e2e8f0">().</tspan><tspan fill="#fbbf24">ship</tspan><tspan fill="#e2e8f0">()</tspan></text>
-    <text x="-32" y="310" font-size="57"><tspan fill="#64748b"># </tspan><tspan fill="#93c5fd">0x7F3A</tspan><tspan fill="#e2e8f0"> / </tspan><tspan fill="#c084fc">010101</tspan></text>
-    <text x="-40" y="390" font-size="63"><tspan fill="#c084fc">await</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#60a5fa">launch</tspan><tspan fill="#e2e8f0">()</tspan></text>
+    <text x="0" y="24" font-size="31"><tspan fill="#c084fc">class</tspan><tspan fill="#e2e8f0"> Vornex(</tspan><tspan fill="#60a5fa">FullStack</tspan><tspan fill="#e2e8f0">):</tspan></text>
+    <text x="8" y="82" font-size="38"><tspan fill="#e2e8f0">  </tspan><tspan fill="#c084fc">def</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#fbbf24">build</tspan><tspan fill="#e2e8f0">(self):</tspan></text>
+    <text x="16" y="148" font-size="44"><tspan fill="#e2e8f0">    </tspan><tspan fill="#c084fc">return</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#a7f3d0">"clean_code"</tspan></text>
+    <text x="24" y="220" font-size="51"><tspan fill="#e2e8f0">  </tspan><tspan fill="#60a5fa">secure</tspan><tspan fill="#e2e8f0">().</tspan><tspan fill="#fbbf24">ship</tspan><tspan fill="#e2e8f0">()</tspan></text>
+    <text x="32" y="298" font-size="58"><tspan fill="#64748b"># </tspan><tspan fill="#93c5fd">0x7F3A</tspan><tspan fill="#e2e8f0"> / </tspan><tspan fill="#c084fc">010101</tspan></text>
+    <text x="40" y="378" font-size="64"><tspan fill="#c084fc">await</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#60a5fa">launch</tspan><tspan fill="#e2e8f0">()</tspan></text>
+   </g>
+  </g>
+  <!-- technology marks integrated into the code field -->
+  <g font-family="Arial,sans-serif" font-weight="800" text-anchor="middle" opacity=".62">
+   <g transform="translate(95 405) rotate(-13)">
+    <path d="M-25 -14Q-39 -2 -22 12L-7 18Q-1 24 6 14L18 -2Q25 -15 12 -22L-4 -28" fill="none" stroke="#60a5fa" stroke-width="5" stroke-linecap="round"/>
+    <path d="M25 14Q39 2 22 -12L7 -18Q1 -24 -6 -14L-18 2Q-25 15 -12 22L4 28" fill="none" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+    <text y="53" font-size="16" fill="#93c5fd">PYTHON</text>
+   </g>
+   <g transform="translate(305 405) rotate(-13)">
+    <path d="M-19 -22H3Q24 -22 24 0Q24 22 3 22H-19Z" fill="none" stroke="#86efac" stroke-width="5"/>
+    <text y="7" font-size="19" fill="#86efac">D</text><text y="53" font-size="16" fill="#86efac">DJANGO</text>
+   </g>
+   <g transform="translate(1310 410) rotate(-13)">
+    <rect x="-28" y="-25" width="56" height="50" rx="5" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-width="2"/>
+    <text y="9" font-size="29" fill="#fbbf24">JS</text>
+    <text y="54" font-size="16" fill="#fbbf24">JAVASCRIPT</text>
+   </g>
+   <g transform="translate(1510 410) rotate(-13)">
+    <path d="M-27 17Q-36 -9 -8 -24Q-2 -4 13 -15Q31 -3 25 17Q10 7 0 23Q-12 9 -27 17Z" fill="none" stroke="#60a5fa" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-7 8L1 -5L8 8" fill="none" stroke="#60a5fa" stroke-width="3"/>
+    <text y="53" font-size="15" fill="#93c5fd">KALI LINUX</text>
    </g>
   </g>
  </g>
- <!-- fine circuit traces at the outer edges -->
- <g class="ambient" fill="none" stroke-linejoin="round">
-  <path d="M-90 420L250 70 470 70 180 520M-30 460L290 125 410 125 140 520" stroke="#60a5fa" stroke-opacity=".13" stroke-width="2"/>
-  <path d="M1690 80L1350 450 1130 450 1420 0M1630 45L1310 390 1190 390 1460 0" stroke="#a78bfa" stroke-opacity=".13" stroke-width="2"/>
-  <path d="M0 115L260 0M1600 410L1330 520" stroke="#94a3b8" stroke-opacity=".12"/>
-  <path d="M0 470L250 470 300 420M1600 55L1360 55 1310 105" stroke="url(#blue)" stroke-opacity=".5" stroke-width="2"/>
- </g>
- <g fill="none" stroke="#67e8f9" stroke-opacity=".22" stroke-width="1.5">
-  <path d="M0 170H110L150 130H300M0 188H82L128 142H220M0 205H65L105 165H180"/>
-  <path d="M1600 330H1490L1450 370H1300M1600 312H1518L1472 358H1380M1600 295H1535L1495 335H1420"/>
- </g>
- <g fill="#67e8f9" opacity=".55"><circle cx="300" cy="112" r="3"/><circle cx="220" cy="142" r="2.5"/><circle cx="1300" cy="408" r="3"/><circle cx="1380" cy="358" r="2.5"/></g>
- <g opacity=".18" fill="url(#micro)"><path d="M20 20H350V110H20z"/><path d="M1250 410H1580V500H1250z"/></g>
  <!-- wordmark remains unobstructed and dominant -->
  <path d="M520 322H1080" stroke="#dbeafe" stroke-opacity=".18"/>
  <path d="M650 322H950" stroke="url(#blue)" stroke-width="3" filter="url(#neon)"/>
