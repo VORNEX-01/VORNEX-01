@@ -13,11 +13,11 @@
 </defs>
 <style>
  .logo{font-family:Impact,'Arial Narrow','Roboto Condensed',sans-serif;font-weight:900;letter-spacing:30px}
- .white{fill:url(#silver);animation:white 3.4s steps(1,end) infinite}
- .blue{fill:#087cff;opacity:0;animation:blue 3.4s steps(1,end) infinite}
- .violet{fill:#b45cff;opacity:0;animation:violet 3.4s steps(1,end) infinite}
- .black{fill:#03060c;opacity:0;animation:black 3.4s steps(1,end) infinite}
- .shift1{animation:shift1 3.4s steps(1,end) infinite}.shift2{animation:shift2 3.4s steps(1,end) infinite}
+ .white{fill:url(#silver);animation:white 2.6s steps(1,end) infinite}
+ .blue{fill:#087cff;opacity:0;animation:blue 2.6s steps(1,end) infinite}
+ .violet{fill:#b45cff;opacity:0;animation:violet 2.6s steps(1,end) infinite}
+ .black{fill:#03060c;opacity:0;animation:black 2.6s steps(1,end) infinite}
+ .shift1{animation:shift1 2.6s steps(1,end) infinite}.shift2{animation:shift2 2.6s steps(1,end) infinite}
  .codepanel{fill:url(#panel);stroke:#cbd5e1;stroke-opacity:.19;stroke-width:1.5}
  .code{font-family:'Courier New',monospace;font-weight:700}
  @keyframes white{0%,14%,34%,100%{opacity:1}15%,33%{opacity:.08}}
