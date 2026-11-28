@@ -1,26 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+<title id="title">VORNEX cyber identity</title>
+<desc id="desc">Monochrome cyberpunk banner with colorful code fragments and an animated glitching VORNEX wordmark.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#030712"/><stop offset=".52" stop-color="#071a3a"/><stop offset="1" stop-color="#160b35"/></linearGradient>
- <linearGradient id="neon" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".52" stop-color="#3b82f6"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
- <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#93c5fd"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="shadow"><feGaussianBlur stdDeviation="3"/></filter>
- <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#38bdf8" stroke-opacity=".09"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020305"/><stop offset=".52" stop-color="#090b10"/><stop offset="1" stop-color="#000"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#e7e9ed"/><stop offset="1" stop-color="#8b929d"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00d9ff"/><stop offset=".5" stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+ <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="10" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="tightGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".055" stroke-width="1"/></pattern>
+ <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 4H4" stroke="#fff" stroke-opacity=".035"/></pattern>
+ <clipPath id="wordClip"><text x="800" y="302" text-anchor="middle">VORNEX</text></clipPath>
 </defs>
-<rect width="1600" height="520" fill="url(#bg)"/><rect width="1600" height="520" fill="url(#grid)"/>
-<g fill="none" stroke="url(#neon)" stroke-width="2" opacity=".35"><path d="M0 390H1600M0 410H1600M180 0V520M1420 0V520"/><path d="M0 100L260 100 330 170H500M1600 150H1360L1290 220H1100"/></g>
-<g font-family="monospace" font-weight="bold" fill="#38bdf8" opacity=".17">
- <text x="60" y="100" font-size="54">const build = async () =&gt; {</text><text x="100" y="155" font-size="40">return await innovate();</text><text x="75" y="205" font-size="34">}</text>
- <text x="1120" y="95" font-size="45">class VORNEX {</text><text x="1170" y="150" font-size="38">secure();</text><text x="1170" y="200" font-size="38">deploy();</text>
- <text x="100" y="475" font-size="27">01001000 01000001 01000011 01001011</text><text x="1080" y="470" font-size="25">git push origin main</text>
+<style>
+ .word{font-family:'Arial Narrow','Roboto Condensed','Helvetica Neue',sans-serif;font-stretch:condensed;font-weight:900;letter-spacing:19px}
+ .base{fill:#fff;animation:basePulse 5.4s steps(1,end) infinite}
+ .glitchA{fill:#079bff;opacity:0;animation:glitchA 5.4s steps(1,end) infinite}
+ .glitchB{fill:#05070b;opacity:0;animation:glitchB 5.4s steps(1,end) infinite}
+ .glitchC{fill:#64dfff;opacity:0;animation:glitchC 5.4s steps(1,end) infinite}
+ @keyframes basePulse{0%,34%,69%,100%{opacity:1}35%,68%{opacity:.08}}
+ @keyframes glitchA{0%,34%,69%,100%{opacity:0}35%{opacity:.95}37%{opacity:.25}40%{opacity:1}43%{opacity:.15}46%,60%{opacity:.9}64%,68%{opacity:0}}
+ @keyframes glitchB{0%,34%,69%,100%{opacity:0}35%{opacity:.8}38%{opacity:0}42%{opacity:.95}45%{opacity:.2}49%,61%{opacity:.8}65%,68%{opacity:0}}
+ @keyframes glitchC{0%,34%,69%,100%{opacity:0}36%{opacity:.9}39%{opacity:0}44%{opacity:.85}47%{opacity:.15}52%,59%{opacity:.9}63%,68%{opacity:0}}
+ .jitA{animation:jitA 5.4s steps(1,end) infinite}
+ .jitB{animation:jitB 5.4s steps(1,end) infinite}
+ @keyframes jitA{0%,34%,69%,100%{transform:translate(0,0)}35%{transform:translate(-9px,2px)}37%{transform:translate(8px,-3px)}40%{transform:translate(-5px,1px)}43%{transform:translate(7px,0)}47%,60%{transform:translate(-3px,-1px)}65%,68%{transform:translate(0,0)}}
+ @keyframes jitB{0%,34%,69%,100%{transform:translate(0,0)}36%{transform:translate(8px,-2px)}39%{transform:translate(-7px,2px)}42%{transform:translate(5px,0)}46%{transform:translate(-8px,-1px)}50%,61%{transform:translate(3px,1px)}66%,68%{transform:translate(0,0)}}
+</style>
+<rect width="1600" height="560" fill="url(#bg)"/><rect width="1600" height="560" fill="url(#grid)"/><rect width="1600" height="560" fill="url(#scan)"/>
+<!-- angular frame and circuitry -->
+<g fill="none" stroke="#fff" stroke-opacity=".24" stroke-width="1.5"><path d="M0 86H310l38 38h160M1600 86h-310l-38 38h-160M0 474h260l48-48h190M1600 474h-260l-48-48h-190"/><path d="M90 0v560M1510 0v560M0 280h120M1480 280h120"/></g>
+<g fill="none" stroke="url(#blue)" stroke-width="2" opacity=".8"><path d="M0 150h190l34 34h80M1600 150h-190l-34 34h-80M0 410h210l32-32h68M1600 410h-210l-32-32h-68"/></g>
+<!-- floating code, deliberately restrained -->
+<g font-family="monospace" font-weight="700" opacity=".9">
+ <text x="72" y="115" font-size="27" fill="#35d8ff">01  const</text><text x="72" y="150" font-size="23" fill="#f3f4f6">build = async () =&gt; {</text><text x="105" y="184" font-size="22" fill="#a78bfa">return</text><text x="190" y="184" font-size="22" fill="#facc15"> secure();</text><text x="72" y="218" font-size="23" fill="#f3f4f6">}</text>
+ <text x="1190" y="112" font-size="26" fill="#a78bfa">class</text><text x="1280" y="112" font-size="26" fill="#35d8ff"> VORNEX</text><text x="1220" y="150" font-size="22" fill="#f3f4f6">deploy( )</text><text x="1220" y="184" font-size="22" fill="#fb7185">return</text><text x="1310" y="184" font-size="22" fill="#34d399"> true;</text>
+ <text x="88" y="500" font-size="20" fill="#64748b">01001000 01000001 01000011 01001011</text><text x="1170" y="500" font-size="20" fill="#38bdf8">sudo ./ create_future</text>
+ <text x="570" y="78" font-size="18" fill="#a3a3a3" opacity=".55">SYSTEM // ONLINE</text><text x="970" y="78" font-size="18" fill="#a3a3a3" opacity=".55">VNX_027</text>
 </g>
-<g opacity=".32" filter="url(#glow)" fill="none" stroke="url(#neon)" stroke-width="5"><path d="M300 245l-65 35 65 35M1300 245l65 35-65 35"/><path d="M390 230l-35 100M1210 230l35 100"/></g>
-<g transform="translate(0 10)" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="150" text-anchor="middle" letter-spacing="8">
- <text x="800" y="310" fill="#2563eb" opacity=".55" filter="url(#shadow)">VORNEX</text>
- <text x="800" y="300" fill="url(#metal)" stroke="#dbeafe" stroke-width="1.5" filter="url(#glow)">VORNEX</text>
+<!-- central light field -->
+<ellipse cx="800" cy="275" rx="430" ry="155" fill="#fff" opacity=".035" filter="url(#softGlow)"/>
+<g class="word" font-size="154" text-anchor="middle">
+ <text class="glitchB jitB" x="800" y="302">VORNEX</text>
+ <text class="glitchA jitA" x="800" y="302">VORNEX</text>
+ <text class="glitchC jitB" x="800" y="302">VORNEX</text>
+ <text class="base" x="800" y="302" fill="url(#silver)" stroke="#fff" stroke-opacity=".55" stroke-width="1.2">VORNEX</text>
 </g>
-<path d="M390 350H1210" stroke="url(#neon)" stroke-width="2" opacity=".9"/>
-<text x="800" y="398" fill="#bae6fd" font-family="monospace" font-size="24" letter-spacing="8" text-anchor="middle">ENGINEERING DIGITAL EXPERIENCES</text>
-<g fill="#38bdf8" filter="url(#glow)"><circle cx="210" cy="275" r="4"/><circle cx="1390" cy="275" r="4"/><circle cx="800" cy="445" r="3"/></g>
-<rect x="1" y="1" width="1598" height="518" fill="none" stroke="#2563eb" stroke-opacity=".35" stroke-width="2"/>
+<g opacity=".9"><path d="M430 344H1170" stroke="#fff" stroke-opacity=".65"/><path d="M570 344H1030" stroke="url(#blue)" stroke-width="3" filter="url(#tightGlow)"/></g>
+<text x="800" y="397" fill="#d1d5db" font-family="monospace" font-size="23" letter-spacing="9" text-anchor="middle">ENGINEERING DIGITAL EXPERIENCES</text>
+<text x="800" y="433" fill="#737b87" font-family="monospace" font-size="14" letter-spacing="5" text-anchor="middle">CODE  /  BUILD  /  SECURE  /  EVOLVE</text>
+<g fill="#fff"><circle cx="90" cy="280" r="3"/><circle cx="1510" cy="280" r="3"/><circle cx="800" cy="35" r="2"/></g>
+<g fill="none" stroke="#fff" stroke-opacity=".5"><path d="M30 30h44M30 30v44M1570 30h-44M1570 30v44M30 530h44M30 530v-44M1570 530h-44M1570 530v-44"/></g>
+<rect x="1" y="1" width="1598" height="558" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2"/>
 </svg>
