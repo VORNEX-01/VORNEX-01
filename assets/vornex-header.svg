@@ -1,13 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
 <title id="title">VΩRNEX | Full-Stack Developer</title>
-<desc id="desc">Graphite cyber banner with large tilted dimensional code panels and a bright white VORNEX wordmark that periodically glitches in electric blue and violet.</desc>
+<desc id="desc">Graphite and midnight-blue cyber banner with layered light architecture, fine circuit traces, subtle code fragments and an animated VORNEX wordmark.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11151b"/><stop offset=".48" stop-color="#242a33"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
- <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#343c48" stop-opacity=".85"/><stop offset=".55" stop-color="#171d26" stop-opacity=".72"/><stop offset="1" stop-color="#090d13" stop-opacity=".92"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10151d"/><stop offset=".48" stop-color="#202a38"/><stop offset="1" stop-color="#090e17"/></linearGradient>
+ <radialGradient id="core" cx="50%" cy="48%" r="58%"><stop stop-color="#17618c" stop-opacity=".42"/><stop offset=".48" stop-color="#172b48" stop-opacity=".2"/><stop offset="1" stop-color="#080d16" stop-opacity="0"/></radialGradient>
+ <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67e8f9" stop-opacity="0"/><stop offset=".48" stop-color="#38bdf8" stop-opacity=".18"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient>
  <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#f0f3f7"/><stop offset="1" stop-color="#aab3c0"/></linearGradient>
  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00d9ff"/><stop offset=".48" stop-color="#2563eb"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
- <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#dbeafe" stroke-opacity=".045"/></pattern>
- <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#cbd5e1" stroke-opacity=".045" stroke-width="1"/></pattern>
+ <pattern id="micro" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#93c5fd" opacity=".22"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="30"/></filter>
  <filter id="neon" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  <clipPath id="frame"><rect width="1600" height="520"/></clipPath>
 </defs>
@@ -18,7 +20,6 @@
  .violet{fill:#b45cff;opacity:0;animation:violet 2.6s steps(1,end) infinite}
  .black{fill:#03060c;opacity:0;animation:black 2.6s steps(1,end) infinite}
  .shift1{animation:shift1 2.6s steps(1,end) infinite}.shift2{animation:shift2 2.6s steps(1,end) infinite}
- .codepanel{fill:url(#panel);stroke:#cbd5e1;stroke-opacity:.19;stroke-width:1.5}
  .code{font-family:'Courier New',monospace;font-weight:700}
  @keyframes white{0%,14%,34%,100%{opacity:1}15%,33%{opacity:.08}}
  @keyframes blue{0%,14%,34%,100%{opacity:0}15%,18%,23%,29%{opacity:1}19%,22%,30%,33%{opacity:.24}}
@@ -26,50 +27,50 @@
  @keyframes black{0%,14%,34%,100%{opacity:0}15%,19%,24%,29%{opacity:.96}20%,23%,30%,33%{opacity:.2}}
  @keyframes shift1{0%,14%,34%,100%{transform:translate(0,0)}15%{transform:translate(-12px,2px)}18%{transform:translate(10px,-3px)}22%{transform:translate(-8px,1px)}27%,31%{transform:translate(5px,0)}33%{transform:translate(0,0)}}
  @keyframes shift2{0%,14%,34%,100%{transform:translate(0,0)}16%{transform:translate(11px,-2px)}19%{transform:translate(-10px,2px)}24%{transform:translate(8px,0)}28%,32%{transform:translate(-4px,-1px)}33%{transform:translate(0,0)}}
- @media(max-width:700px){.logo{letter-spacing:8px}.codepanelgroup{opacity:.34}.code{font-size:21px!important}.sub{font-size:20px!important;letter-spacing:3px!important}.tiny{display:none}}
+ @media(max-width:700px){.logo{letter-spacing:8px}.ambient{opacity:.55}.code{font-size:17px!important}.sub{font-size:20px!important;letter-spacing:3px!important}.tiny{display:none}}
  @media(prefers-reduced-motion:reduce){.white,.blue,.violet,.black,.shift1,.shift2{animation:none}.white{opacity:1}.blue,.violet,.black{opacity:0}}
 </style>
 <g clip-path="url(#frame)">
- <rect width="1600" height="520" fill="url(#bg)"/><rect width="1600" height="520" fill="url(#grid)"/>
- <path d="M0 90L420 0h210L0 190zM1600 350L1230 520h-260l630-290z" fill="#64748b" opacity=".055"/>
- <path d="M0 455L350 520H0zM1600 40L1360 0h240z" fill="#cbd5e1" opacity=".05"/>
- <g class="codepanelgroup">
-  <g transform="translate(55 82) skewY(-13) rotate(-5 260 150)">
-   <path d="M20 20L520 0 490 265 -10 290z" fill="#000" opacity=".45" transform="translate(12 17)" filter="url(#shadow)"/>
-   <path class="codepanel" d="M20 20L520 0 490 265 -10 290z"/><path d="M20 20L520 0" stroke="#67e8f9" stroke-opacity=".6" stroke-width="3"/>
-   <g class="code" font-size="29">
-    <text x="35" y="75" fill="#67e8f9">const</text><text x="145" y="75" fill="#f8fafc"> system = {</text>
-    <text x="62" y="119" fill="#c4b5fd">architecture:</text><text x="275" y="119" fill="#fbbf24">'clean',</text>
-    <text x="62" y="163" fill="#86efac">security:</text><text x="205" y="163" fill="#f8fafc"> true,</text>
-    <text x="62" y="207" fill="#f472b6">deploy:</text><text x="185" y="207" fill="#67e8f9"> async</text>
-    <text x="35" y="250" fill="#f8fafc">};</text>
-   </g>
-   <path d="M0 290l-10 18 500-25v-18" fill="#070b11" stroke="#64748b" stroke-opacity=".4"/>
-  </g>
-  <g transform="translate(1030 86) skewY(12) rotate(5 260 150)">
-   <path d="M20 20L520 0 490 265 -10 290z" fill="#000" opacity=".48" transform="translate(12 17)" filter="url(#shadow)"/>
-   <path class="codepanel" d="M20 20L520 0 490 265 -10 290z"/><path d="M20 20L520 0" stroke="#c4b5fd" stroke-opacity=".7" stroke-width="3"/>
-   <g class="code" font-size="28">
-    <text x="35" y="75" fill="#c4b5fd">class</text><text x="130" y="75" fill="#f8fafc"> Vornex:</text>
-    <text x="62" y="119" fill="#67e8f9">def</text><text x="125" y="119" fill="#fbbf24"> build(self):</text>
-    <text x="92" y="163" fill="#86efac">return</text><text x="205" y="163" fill="#f8fafc"> products</text>
-    <text x="62" y="207" fill="#f472b6">deploy()</text><text x="225" y="207" fill="#67e8f9"> # live</text>
-    <text x="35" y="250" fill="#f8fafc">01010101</text>
-   </g>
-   <path d="M0 290l-10 18 500-25v-18" fill="#070b11" stroke="#64748b" stroke-opacity=".4"/>
-  </g>
-  <g class="tiny code" font-size="23" opacity=".75">
-   <text x="580" y="92" fill="#67e8f9">01 / BUILD</text><text x="860" y="120" fill="#c4b5fd">0x7F3A</text>
-   <text x="600" y="455" fill="#fbbf24">git commit -m "ship"</text><text x="1070" y="455" fill="#86efac">sudo ./secure.sh</text>
-  </g>
+ <rect width="1600" height="520" fill="url(#bg)"/><rect width="1600" height="520" fill="url(#core)"/><rect width="1600" height="520" fill="url(#grid)"/>
+ <!-- soft atmospheric light -->
+ <ellipse cx="800" cy="255" rx="520" ry="190" fill="#087cff" opacity=".09" filter="url(#blur)"/>
+ <ellipse cx="180" cy="250" rx="250" ry="300" fill="#0ea5e9" opacity=".08" filter="url(#blur)"/>
+ <ellipse cx="1430" cy="270" rx="270" ry="300" fill="#7c3aed" opacity=".07" filter="url(#blur)"/>
+ <!-- layered angular light architecture, not panels -->
+ <g class="ambient" fill="none" stroke-linejoin="round">
+  <path d="M-90 420L250 70 470 70 180 520" stroke="#60a5fa" stroke-opacity=".16" stroke-width="2"/>
+  <path d="M-30 460L290 125 410 125 140 520" stroke="#67e8f9" stroke-opacity=".10" stroke-width="12"/>
+  <path d="M1690 80L1350 450 1130 450 1420 0" stroke="#a78bfa" stroke-opacity=".15" stroke-width="2"/>
+  <path d="M1630 45L1310 390 1190 390 1460 0" stroke="#60a5fa" stroke-opacity=".09" stroke-width="12"/>
+  <path d="M0 115L260 0M1600 410L1330 520" stroke="#94a3b8" stroke-opacity=".12"/>
+  <path d="M0 470L250 470 300 420M1600 55L1360 55 1310 105" stroke="url(#blue)" stroke-opacity=".5" stroke-width="2"/>
  </g>
+ <!-- fine circuit traces framing the central space -->
+ <g fill="none" stroke="#67e8f9" stroke-opacity=".28" stroke-width="1.5">
+  <path d="M0 170H110L150 130H300M0 188H82L128 142H220M0 205H65L105 165H180"/>
+  <path d="M1600 330H1490L1450 370H1300M1600 312H1518L1472 358H1380M1600 295H1535L1495 335H1420"/>
+  <path d="M260 0V42L300 82V112M290 0V28L330 68M1340 520V478L1300 438V408M1310 520V492L1270 452"/>
+ </g>
+ <g fill="#67e8f9" opacity=".65"><circle cx="300" cy="112" r="3"/><circle cx="220" cy="142" r="2.5"/><circle cx="1300" cy="408" r="3"/><circle cx="1380" cy="358" r="2.5"/></g>
+ <!-- restrained code fragments, integrated into the environment -->
+ <g class="code tiny" font-size="17" opacity=".55">
+  <text x="74" y="280" fill="#67e8f9">01 // initialize</text>
+  <text x="74" y="306" fill="#a5b4fc">const vision = true;</text>
+  <text x="74" y="332" fill="#86efac">build( ); deploy( );</text>
+  <text x="1270" y="185" fill="#c4b5fd">0101 / 0x7F3A</text>
+  <text x="1270" y="211" fill="#67e8f9">auth.secure = true</text>
+  <text x="1270" y="237" fill="#fbbf24">response.status(200)</text>
+ </g>
+ <g opacity=".18" fill="url(#micro)"><path d="M20 20H350V110H20z"/><path d="M1250 410H1580V500H1250z"/></g>
+ <!-- centerline and wordmark -->
+ <path d="M520 322H1080" stroke="#dbeafe" stroke-opacity=".18"/>
+ <path d="M650 322H950" stroke="url(#blue)" stroke-width="3" filter="url(#neon)"/>
  <g class="logo" font-size="156" text-anchor="middle">
   <text x="800" y="282" fill="#05070b" opacity=".95" transform="translate(0 14)">VΩRNEX</text>
   <text x="800" y="282" fill="#64748b" opacity=".85" transform="translate(0 7)">VΩRNEX</text>
   <text class="black shift2" x="800" y="282">VΩRNEX</text><text class="violet shift1" x="800" y="282">VΩRNEX</text>
   <text class="blue shift2" x="800" y="282">VΩRNEX</text><text class="white" x="800" y="282">VΩRNEX</text>
  </g>
- <path d="M530 322H1070" stroke="#dbeafe" stroke-opacity=".22"/><path d="M650 322H950" stroke="url(#blue)" stroke-width="3" filter="url(#neon)"/>
  <text class="sub" x="800" y="380" fill="#f8fafc" font-family="monospace" font-size="25" font-weight="700" letter-spacing="8" text-anchor="middle">FULL-STACK DEVELOPER</text>
  <text class="tiny" x="800" y="416" fill="#cbd5e1" font-family="monospace" font-size="17" letter-spacing="4" text-anchor="middle">REACT  /  TYPESCRIPT  /  PYTHON  /  DJANGO</text>
  <path d="M0 496H1600" stroke="#e2e8f0" stroke-opacity=".12"/>
