@@ -2,10 +2,12 @@
 
 <img src="https://raw.githubusercontent.com/VORNEX-01/VORNEX-01/main/assets/vornex-header.svg" width="100%" alt="VORNEX cyber developer banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=760&lines=FULL-STACK+DEVELOPER;REACT+%2B+TYPESCRIPT+%2B+DJANGO;BUILDING+REAL+WEB+APPLICATIONS;LEARNING+SECURITY.+THINKING+IN+SYSTEMS." alt="Animated VORNEX introduction"/>
-
-<a href="https://github.com/VORNEX-01"><img src="https://img.shields.io/badge/GITHUB-VORNEX--01-080808?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
-<a href="https://www.linkedin.com/in/vornex01"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-080808?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn profile"/></a>
+<p>
+  <img src="https://img.shields.io/badge/GITHUB-VORNEX--01-080808?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <a href="https://www.linkedin.com/in/vornex01"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-080808?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/vornex_web/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-080808?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"/></a>
+  <img src="https://img.shields.io/badge/WEBSITE-COMING_SOON-202020?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website coming soon"/>
+</p>
 
 </div>
 
@@ -15,9 +17,9 @@
 
 ### `$ whoami`
 
-**Independent Full-Stack Developer** · Building, learning, shipping.
+**Independent Full-Stack Developer**
 
-I turn ideas into functional web products, combining thoughtful frontend experiences with dependable backend systems.
+I build web applications by combining thoughtful frontend experiences with dependable backend systems.
 
 </div>
 
@@ -40,34 +42,44 @@ I turn ideas into functional web products, combining thoughtful frontend experie
 
 <div align="center">
 
-**FRONTEND**
+<img src="https://img.shields.io/badge/01_FRONTEND-UI_&_WEB-101010?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Frontend"/>
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS and Vite"/>
 
-**BACKEND & LANGUAGES**
+<br/>
+
+<img src="https://img.shields.io/badge/02_BACKEND-ENGINEERING-101010?style=for-the-badge&logo=django&logoColor=44B78B" alt="Backend and languages"/>
 
 <img src="https://skillicons.dev/icons?i=python,django,php,rust&theme=dark" alt="Python, Django, PHP and Rust"/>
 
-**DATABASES & API WORK**
+<br/>
 
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,postman&theme=dark" alt="PostgreSQL, SQLite, Redis and Postman"/>
+<img src="https://img.shields.io/badge/03_DATABASES- DATA_LAYER-101010?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="Databases and data layer"/>
 
-**TOOLS & SYSTEMS**
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,wordpress&theme=dark" alt="Git, GitHub, Linux, VS Code and WordPress"/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=dark" alt="PostgreSQL, MySQL, SQLite and Redis"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/CURSOR-IDE-171717?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor IDE"/>
-<img src="https://img.shields.io/badge/REST-APIs-171717?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs"/>
-<img src="https://img.shields.io/badge/KALI-LINUX-171717?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
-<img src="https://img.shields.io/badge/BRAVE-BROWSER-171717?style=for-the-badge&logo=brave&logoColor=white" alt="Brave Browser"/>
+<img src="https://img.shields.io/badge/04_TOOLS_&_SYSTEMS-DEV_ENVIRONMENT-101010?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Tools and systems"/>
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,kali,vscode,cursor,postman,wordpress&theme=dark" alt="Git, GitHub, Linux, Kali Linux, VS Code, Cursor, Postman and WordPress"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/REST_API-API_DESIGN-171717?style=flat-square&logo=swagger&logoColor=85EA2D" alt="REST API"/>
 
 </div>
 
 <sub>PHP and WordPress: basic familiarity. Rust: learning. Web security and Kali Linux: learning in legal lab environments.</sub>
 
-## `02 / FEATURED BUILD`
+## `02 / CURRENTLY EXPLORING`
+
+- Application security fundamentals and common web vulnerabilities.
+- Linux command-line workflows and Kali Linux lab tools.
+- Networking concepts behind modern web applications.
+- Rust fundamentals, better architecture, testing, and maintainable code.
+
+## `03 / FEATURED BUILD`
 
 <div align="center">
 
@@ -86,27 +98,20 @@ A SaaS-style application for managing projects, tasks, clients, and reports. Bui
 
 **Built with:** React 19 · TypeScript · Vite · Python · Django · Django REST Framework
 
-## `03 / CURRENTLY EXPLORING`
-
-- Application security fundamentals and common web vulnerabilities.
-- Linux command-line workflows and Kali Linux lab tools.
-- Networking concepts behind modern web applications.
-- Rust fundamentals, better architecture, testing, and maintainable code.
-
 ## `04 / GITHUB SIGNAL`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VORNEX-01&show_icons=true&hide_border=true&bg_color=080808&title_color=FFFFFF&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VORNEX-01&layout=compact&hide_border=true&bg_color=080808&title_color=FFFFFF&text_color=C9D1D9" alt="Most used languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=VORNEX-01&show_icons=true&hide_border=true&bg_color=080808&title_color=FFFFFF&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VORNEX-01&layout=compact&hide_border=true&bg_color=080808&title_color=FFFFFF&text_color=C9D1D9&langs_count=8" alt="Most used languages"/>
 
 <br/>
 
-<img width="78%" src="https://streak-stats.demolab.com?user=VORNEX-01&theme=dark&hide_border=true&background=080808&ring=2563EB&fire=38BDF8&currStreakLabel=FFFFFF" alt="GitHub contribution streak"/>
+<img width="88%" src="https://streak-stats.demolab.com?user=VORNEX-01&theme=dark&hide_border=true&background=080808&ring=FFFFFF&fire=38BDF8&currStreakLabel=FFFFFF&sideLabels=9CA3AF&dates=6B7280" alt="GitHub contribution streak"/>
 
 <br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VORNEX-01&bg_color=080808&color=C9D1D9&line=2563EB&point=38BDF8&area=true&hide_border=true" alt="GitHub activity graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VORNEX-01&bg_color=080808&color=E5E7EB&line=38BDF8&point=FFFFFF&area=true&area_color=111827&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" alt="GitHub activity graph"/>
 
 </div>
 
@@ -122,10 +127,9 @@ A SaaS-style application for managing projects, tasks, clients, and reports. Bui
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:333333,100:050505&height=3&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:555555,100:050505&height=3&section=footer" width="100%" alt=""/>
 
-### BUILD. LEARN. SHIP. REPEAT.
-
-<sub>VORNEX · Independent Full-Stack Developer</sub>
+### VΩRNEX
+**INDEPENDENT BULLETPROOF DEVELOPER**
 
 </div>
