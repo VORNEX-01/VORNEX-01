@@ -22,7 +22,7 @@ jobs:
           github_user_name: VORNEX-01
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#38BDF8&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#E5E7EB&color_dots=#161B22,#30363D,#6E7681,#A5B4FC,#38BDF8
 
       - name: Publish animation
         uses: crazy-max/ghaction-github-pages@v4
