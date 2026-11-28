@@ -54,7 +54,7 @@ I build web applications by combining thoughtful frontend experiences with depen
 
 <br/>
 
-<img src="https://img.shields.io/badge/03_DATABASES- DATA_LAYER-101010?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="Databases and data layer"/>
+<img src="https://img.shields.io/badge/03_DATABASES-DATA_LAYER-101010?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="Databases and data layer"/>
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=dark" alt="PostgreSQL, MySQL, SQLite and Redis"/>
 
