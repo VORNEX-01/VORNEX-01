@@ -35,21 +35,27 @@
  <ellipse cx="800" cy="255" rx="520" ry="190" fill="#087cff" opacity=".09" filter="url(#blur)"/>
  <ellipse cx="180" cy="250" rx="250" ry="300" fill="#0ea5e9" opacity=".08" filter="url(#blur)"/>
  <ellipse cx="1430" cy="270" rx="270" ry="300" fill="#7c3aed" opacity=".07" filter="url(#blur)"/>
- <!-- oversized code typography on receding perspective planes, no panels -->
- <g class="codeplane" opacity=".43">
-  <g transform="matrix(1,-0.22,0.12,0.72,-42,118)">
-   <text x="0" y="35" font-size="21" fill="#a5b4fc">const interface = await createApp({</text>
-   <text x="8" y="100" font-size="27" fill="#67e8f9">  architecture: "scalable",</text>
-   <text x="15" y="174" font-size="34" fill="#c4b5fd">  security: true,</text>
-   <text x="22" y="260" font-size="43" fill="#86efac">  deploy: "production"</text>
-   <text x="30" y="355" font-size="52" fill="#f0abfc">}); // VORNEX</text>
+ <!-- oversized syntax-highlighted code fields receding into depth, no panels -->
+ <g class="codeplane" opacity=".48">
+  <g transform="matrix(1.08,-0.24,0.16,0.82,-38,86)">
+   <g class="code">
+    <text x="0" y="34" font-size="29"><tspan fill="#c084fc">const</tspan><tspan fill="#e2e8f0"> app </tspan><tspan fill="#7dd3fc">=</tspan><tspan fill="#e2e8f0"> await </tspan><tspan fill="#60a5fa">createApp</tspan><tspan fill="#e2e8f0">({</tspan></text>
+    <text x="8" y="94" font-size="36"><tspan fill="#e2e8f0">  </tspan><tspan fill="#93c5fd">name</tspan><tspan fill="#e2e8f0">: </tspan><tspan fill="#a7f3d0">"VORNEX"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+    <text x="16" y="160" font-size="43"><tspan fill="#e2e8f0">  </tspan><tspan fill="#c084fc">async</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#60a5fa">function</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#fbbf24">deploy</tspan><tspan fill="#e2e8f0">() {</tspan></text>
+    <text x="24" y="232" font-size="50"><tspan fill="#e2e8f0">    </tspan><tspan fill="#c084fc">return</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#60a5fa">secureBuild</tspan><tspan fill="#e2e8f0">();</tspan></text>
+    <text x="32" y="310" font-size="57"><tspan fill="#e2e8f0">  }</tspan><tspan fill="#64748b">  // shipped</tspan></text>
+    <text x="40" y="390" font-size="63"><tspan fill="#c084fc">export</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#c084fc">default</tspan><tspan fill="#e2e8f0"> app;</tspan></text>
+   </g>
   </g>
-  <g transform="matrix(-1,-0.22,-0.12,0.72,1642,118)" text-anchor="end">
-   <text x="0" y="35" font-size="21" fill="#67e8f9">class Vornex(FullStackDeveloper):</text>
-   <text x="-8" y="100" font-size="27" fill="#c4b5fd">  def build(self):</text>
-   <text x="-15" y="174" font-size="34" fill="#fbbf24">    return clean_code</text>
-   <text x="-22" y="260" font-size="43" fill="#86efac">  secure( ); ship( )</text>
-   <text x="-30" y="355" font-size="52" fill="#93c5fd"># 0x7F3A / 010101</text>
+  <g transform="matrix(-1.08,-0.24,-0.16,0.82,1638,86)" text-anchor="end">
+   <g class="code">
+    <text x="0" y="34" font-size="29"><tspan fill="#c084fc">class</tspan><tspan fill="#e2e8f0"> Vornex(</tspan><tspan fill="#60a5fa">FullStack</tspan><tspan fill="#e2e8f0">):</tspan></text>
+    <text x="-8" y="94" font-size="36"><tspan fill="#e2e8f0">  </tspan><tspan fill="#c084fc">def</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#fbbf24">build</tspan><tspan fill="#e2e8f0">(self):</tspan></text>
+    <text x="-16" y="160" font-size="43"><tspan fill="#e2e8f0">    </tspan><tspan fill="#c084fc">return</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#a7f3d0">"clean_code"</tspan></text>
+    <text x="-24" y="232" font-size="50"><tspan fill="#e2e8f0">  </tspan><tspan fill="#60a5fa">secure</tspan><tspan fill="#e2e8f0">().</tspan><tspan fill="#fbbf24">ship</tspan><tspan fill="#e2e8f0">()</tspan></text>
+    <text x="-32" y="310" font-size="57"><tspan fill="#64748b"># </tspan><tspan fill="#93c5fd">0x7F3A</tspan><tspan fill="#e2e8f0"> / </tspan><tspan fill="#c084fc">010101</tspan></text>
+    <text x="-40" y="390" font-size="63"><tspan fill="#c084fc">await</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#60a5fa">launch</tspan><tspan fill="#e2e8f0">()</tspan></text>
+   </g>
   </g>
  </g>
  <!-- fine circuit traces at the outer edges -->
