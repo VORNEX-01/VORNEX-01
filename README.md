@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/GITHUB-VORNEX--01-080808?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   <a href="https://www.linkedin.com/in/vornex01"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-080808?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
   <a href="https://www.instagram.com/vornex_web/"><img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-080808?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"/></a>
-  <img src="https://img.shields.io/badge/WEBSITE-COMING_SOON-202020?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website coming soon"/>
+  <img src="https://img.shields.io/badge/WEBSITE-IN_DEVELOPMENT-30343B?style=for-the-badge&labelColor=20242B" alt="Website in development"/>
 </p>
 
 </div>
@@ -62,10 +62,11 @@ I build web applications by combining thoughtful frontend experiences with depen
 
 <img src="https://img.shields.io/badge/04_TOOLS_&_SYSTEMS-DEV_ENVIRONMENT-101010?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Tools and systems"/>
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,kali,vscode,cursor,postman,wordpress&theme=dark" alt="Git, GitHub, Linux, Kali Linux, VS Code, Cursor, Postman and WordPress"/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,kali,vscode,postman,wordpress&theme=dark" alt="Git, GitHub, Linux, Kali Linux, VS Code, Postman and WordPress"/>
 
 <br/>
 
+<img src="https://img.shields.io/badge/CURSOR-EDITOR-171717?style=flat-square&logo=cursor&logoColor=white" alt="Cursor editor"/>
 <img src="https://img.shields.io/badge/REST_API-API_DESIGN-171717?style=flat-square&logo=swagger&logoColor=85EA2D" alt="REST API"/>
 
 </div>
