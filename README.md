@@ -1,20 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&text=VORNEX&fontSize=82&fontColor=EAF4FF&animation=fadeIn&fontAlignY=36&desc=ENGINEERING%20DIGITAL%20EXPERIENCES&descSize=17&descColor=7DD3FC&descAlignY=59&color=0:050816,35:0B1735,70:123B78,100:0875D1" width="100%" alt="VORNEX animated blue technology banner" />
+<img src="https://raw.githubusercontent.com/VORNEX-01/VORNEX-01/main/assets/vornex-header.svg" width="100%" alt="VORNEX custom neon 3D developer banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=760&lines=FULL-STACK+DEVELOPER;REACT+%2B+TYPESCRIPT+%2B+DJANGO;BUILDING+REAL+WEB+APPLICATIONS;LEARNING+SECURITY.+THINKING+IN+SYSTEMS." alt="Animated VORNEX introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=760&lines=FULL-STACK+DEVELOPER;REACT+%2B+TYPESCRIPT+%2B+DJANGO;BUILDING+REAL+WEB+APPLICATIONS;LEARNING+SECURITY.+THINKING+IN+SYSTEMS." alt="Animated VORNEX introduction"/>
 
 <br/><br/>
 
-<a href="https://github.com/VORNEX-01"><img src="https://img.shields.io/badge/GITHUB-VORNEX--01-0B1020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.instagram.com/vornex_web"><img src="https://img.shields.io/badge/INSTAGRAM-vornex__web-0B1020?style=for-the-badge&logo=instagram&logoColor=E879F9" alt="Instagram"/></a>
-<a href="https://www.linkedin.com/in/vornex01"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0B1020?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=VORNEX-01&style=flat-square&color=075985&label=PROFILE+VIEWS" alt="Profile views"/>
+<a href="https://github.com/VORNEX-01"><img src="https://img.shields.io/badge/GITHUB-VORNEX--01-0B1020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
+<a href="https://www.linkedin.com/in/vornex01"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0B1020?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn profile"/></a>
 
 </div>
 
@@ -74,10 +69,9 @@ I turn ideas into functional web products, combining thoughtful frontend experie
 ### ASTERLOOM 27
 **A full-stack project and operations workspace**
 
-A SaaS-style portfolio application for managing projects, tasks, clients, and reports. Built with a React + TypeScript frontend and a Django REST backend.
+A SaaS-style application for managing projects, tasks, clients, and reports. Built with a React + TypeScript frontend and a Django REST backend.
 
-<a href="https://asterloom-27.pages.dev"><img src="https://img.shields.io/badge/OPEN_LIVE_DEMO-0B1020?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Open live demo"/></a>
-<a href="https://github.com/VORNEX-01/asterloom-27"><img src="https://img.shields.io/badge/EXPLORE_SOURCE-0B1020?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore source code"/></a>
+<a href="https://github.com/VORNEX-01/asterloom-27"><img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-0B1020?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View ASTERLOOM 27 source repository"/></a>
 
 </div>
 
